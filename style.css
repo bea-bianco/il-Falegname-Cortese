@@ -3,7 +3,7 @@
 /* COLORI E MISURE qua fisse poi in tutto il css scrivo solo var(--nome) al posto del codice colore */
  
 :root {
-  --marrone: #6A3F19;            
+  --marrone: #6A3F19;          
   --rovere: #C8993F;             
   --rovere-hover: #D3A146;       
   --oro-bottone: #B77E19;        
@@ -11,8 +11,9 @@
   --verde: #9A9A3D;              
   --verde-hover: #84842F;
   --beige: #DBBD88;              
-  --crema: #FAF7F2;              
+  --crema: #E5DACD;              
   --testo: #333333;
+  --testo-bianco:#FFFFFF;
   --bianco: #FFFFFF;
   --grigio-chiaro: #D1C5BD;      
   --margine-pagina: 48px;        /* distanza dai bordi dello schermo */
@@ -48,6 +49,8 @@ h1, h2, h3, h4, h5, h6 {
   align-items: center;
   justify-content: space-between;
   width: 100%;
+  position: relative;
+  min-height: 54px;
   padding: 0 var(--margine-pagina);           /* distanza dai bordi dello schermo */
   box-sizing: border-box;
 }
@@ -58,7 +61,9 @@ h1, h2, h3, h4, h5, h6 {
 }
  
 .nav-brand-center {
-  flex: 1;
+  position: absolute; 
+  left: 50%; 
+  transform: translateX(-50%);
   display: flex;
   justify-content: center;
   text-align: center;
@@ -99,36 +104,48 @@ h1, h2, h3, h4, h5, h6 {
   list-style: none;
 }
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-/* icona social e per i contatti */
-.footer-social-link,
-.footer-contact-item {
+.nav-links-row.lang-menu { 
+  gap: 8px;                        /* questo serve per spazio e colore IT EN*/
   color: var(--bianco);
-  transition: color 0.2s ease;
 }
+ 
+ 
+ 
+ 
+ /* Testi Hero Section */
+.hero-titolo {
+  color: var(--bianco);
+ 
+}
+
+.hero-sottotitolo {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--bianco);
+  font-size: 1.25rem;
+  font-weight: 500;
+
+}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
  
 /* Hover per le pagine linkate */
 .nav-links-row a:hover,
+.nav-left-space a:hover,
 .footer-links .nav-link:hover,
 .footer-fc h6 a:hover,
 .footer-social-link:hover,
 .footer-contact-item:hover,
-.legal-links a:hover {
+.legal-links a:hover,
+.link-contatto:hover {
   color: var(--rovere-hover);
 }
  
@@ -138,35 +155,42 @@ h1, h2, h3, h4, h5, h6 {
  
  
 /* Pulsanti hero section */
-.btn-hero {
+.pulsante {
   display: inline-block;
-  padding: 10px 24px;
+  padding: 12px 28px;
   border-radius: 12px;
-  color: var(--bianco);
-  text-decoration: none;
   font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
   border: 1px solid transparent;
   transition: 0.2s ease;
 }
- 
-.btn-hero.pieno {
-  background-color: var(--oro-bottone);
-  border-color: var(--oro-bottone);
+
+.pulsante-marrone {
+  background-color: var(--marrone);
+  color: var(--bianco);
 }
-.btn-hero.pieno:hover {
+
+.pulsante-marrone:hover {
   background-color: var(--oro-bottone-hover);
+  color: var(--bianco);
 }
- 
-.btn-hero.outline {
-  background-color: rgba(255, 255, 255, 0.4);
-  border: 1px solid var(--testo);
+
+.pulsante-rovere {
+  background-color: var(--rovere);
+  color: var(--testo);
+}
+
+.pulsante-rovere:hover {
+  background-color: var(--rovere-hover);
   color: var(--testo);
 }
  
 /* sezione alcuni dei nostri numeri*/
 .sezione-numeri {
-  background-color: var(--verde);
+  background-color: var(--marrone);
   padding: 64px 0;
+  color: var(--testo-bianco)
 }
 
 .card-numeri {
@@ -191,14 +215,17 @@ h1, h2, h3, h4, h5, h6 {
 
  /* sezione I clienti che seguiamo */
  
-.sezione-clienti {
-  background-color: var(--beige);
+.sezione-clienti,
+.sezione-contatti {
+  background-color: var(--crema);
   padding: 64px 0;
 }
  
 .sezione-numeri .container, 
 .sezione-clienti .container,
-.sezione-recensioni .container {
+.sezione-recensioni .container,
+.sezione-contatti .container,
+.sezione-faq .container {
   max-width: 1440px;
   padding-left: var(--margine-pagina);
   padding-right: var(--margine-pagina);
@@ -214,8 +241,11 @@ h1, h2, h3, h4, h5, h6 {
 /* stesso aspetto per tutte le card */
 .card-numeri,
 .card-cliente,
-.card-recensioni {
-  background-color: var(--crema);
+.card-recensioni,
+.card-contatto,
+.card-mappa,
+.card-perche {
+  background-color: var(--bianco);
   border-radius: 20px;
 }
 
@@ -234,6 +264,15 @@ h1, h2, h3, h4, h5, h6 {
   margin: 0;
   font-size: 18px;
 }
+
+
+/* Titoli e sottotitoli bianchi solo nelle sezioni marroni */
+.sezione-numeri .titolo-sezione,
+.sezione-numeri .sottotitolo-sezione,
+.sezione-recensioni .titolo-sezione,
+.sezione-recensioni .sottotitolo-sezione {
+  color: var(--bianco);
+}
  
 
 /* le 3 card */
@@ -245,11 +284,11 @@ h1, h2, h3, h4, h5, h6 {
 }
  
 .card-testa {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  margin-bottom: 20px;
+display: flex;
+  flex-direction: column;    
+  align-items: flex-start;   
+  gap: 24px;                 
+  margin-bottom: 16px;       
 }
  
 .card-titolo {
@@ -263,6 +302,7 @@ h1, h2, h3, h4, h5, h6 {
   height: 42px;
   flex-shrink: 0;
   fill: none;
+  color: var(--rovere);
   stroke: var(--rovere);
   stroke-width: 1.5;
   stroke-linecap: round;
@@ -275,47 +315,180 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 1.55;
 }
  
-/* pulsante verde */
-.sezione-bottone {
-  margin-top: 64px;
-  text-align: center;
-}
- 
-.btn-bottone {
-  display: inline-block;
-  padding: 22px 52px;
-  background-color: var(--marrone);
-  color: var(--bianco);
-  font-size: 16px;
-  font-weight: 500;
-  text-decoration: none;
-  border-radius: 24px;
-  transition: background-color 0.2s ease;
-}
- 
-.btn-bottone:hover {
-  background-color: var(--verde-hover);
-  color: var(--bianco);
-}
- 
+
  
   /* sezione RECENSIONIII*/
 
 .sezione-recensioni {
-  background-color: var(--verde);
+  background-color: var(--marrone); /*!!!!!!!!!!!!!!*/
   padding-top: 50px;
 	padding-bottom: 50px; 
   
 }
+.card-recensioni .card-body p:first-child, 
+.card-cliente .card-icon {
+  color: var(--rovere);
+  font-size: 1.8rem;      /* impostazioni stelle recensioni  */
+  letter-spacing: 3px;    
+  line-height: 1;
+}
+
+.corpo-recensione {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
 
 .sezione-call-to-action { 
 	padding-top: 50px;
-	background-color: var(--beige);
+	background-color: var(--crema);
 	padding-bottom: 50px; 
 }
 
 
 
+
+
+/* PAGINA CONTATTI E FAQ */
+
+.icona-contatto,
+.spunta-rovere,
+.link-card-mappa i {
+  color: var(--rovere);
+  font-size: 1.6rem;
+}
+
+/* Campi del form coerenti con le card bianche */
+.campo-contatto {
+  background-color: var(--bianco);
+  color: var(--testo);
+  border: 1px solid rgba(106, 63, 25, 0.2);
+  border-radius: 12px;
+  padding: 14px 18px;
+}
+
+.campo-contatto:focus {
+  border-color: var(--rovere);
+  box-shadow: 0 0 0 0.2rem rgba(200, 153, 63, 0.25);
+}
+
+/* Card Mappa */
+.card-mappa {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.mappa-box {
+  flex: 1;
+  min-height: 360px;
+}
+
+.link-card-mappa,
+.link-contatto {
+  color: var(--testo);
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: color 0.2s ease;
+}
+
+.link-card-mappa:hover {
+  color: var(--marrone);
+}
+
+/* Card Instagram marrone (riprende sezione recensioni e footer) */
+.card-instagram {
+  background-color: var(--marrone);
+  color: var(--bianco);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cerchio-instagram {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--rovere);
+  color: var(--rovere);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.occhiello-instagram {
+  color: var(--bianco);
+  font-size: 0.75rem;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+}
+
+.card-instagram p.small {
+  color: var(--bianco);
+}
+
+.footer-instagram {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.link-instagram {
+  color: var(--bianco);
+  text-decoration: none;
+  font-weight: 500;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: color 0.2s ease;
+}
+
+.link-instagram:hover {
+  color: var(--rovere);
+}
+
+/* Accordion FAQ */
+.sezione-faq {
+  border-top: 1px solid rgba(106, 63, 25, 0.15);
+  padding-top: 48px;
+}
+
+.occhiello-faq {
+  color: var(--marrone);
+  font-size: 0.75rem;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+}
+
+.sezione-faq .accordion-item {
+  background-color: transparent;
+  border-bottom: 1px solid rgba(106, 63, 25, 0.2);
+}
+
+.sezione-faq .accordion-button {
+  background-color: transparent;
+  color: var(--testo);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.05rem;
+  padding: 20px 0;
+  box-shadow: none;
+}
+
+.sezione-faq .accordion-button:not(.collapsed) {
+  color: var(--marrone);
+  background-color: transparent;
+}
+
+.sezione-faq .accordion-body {
+  background-color: transparent;
+  color: var(--testo);
+  padding: 0 0 20px 0;
+}
 
 
  
@@ -325,8 +498,14 @@ h1, h2, h3, h4, h5, h6 {
  
  
 /*qua in avanti footer*/
- 
-.nav-links-row a {
+ .footer-fc h6 {
+  font-family: 'Agdasima', sans-serif;
+  letter-spacing: 1px;
+  color: var(--bianco);
+}
+
+.nav-links-row a,
+.nav-left-space a {
   text-decoration: none;
   color: var(--bianco);
   font-family: 'Agdasima', sans-serif;
@@ -339,16 +518,15 @@ h1, h2, h3, h4, h5, h6 {
 }
 /* i link del footer partono bianchi */
 .footer-links .nav-link,
-.footer-fc h6 a,
 .footer-social-link,
-.legal-links a {
+.footer-contact-item {
   color: var(--bianco);
   transition: color 0.2s ease;
 }
 
 
 .footer-fc {
-  background-color: var(--marrone); /* marrone noce */
+  background-color: var(--marrone); /*!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!*/
   color: var(--bianco);
 }
  
@@ -357,16 +535,15 @@ h1, h2, h3, h4, h5, h6 {
  
  
 .legal-links {
-  margin-top: 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
+  margin-top: 0px;
+  line-height: 1.5;
 }
  
 .legal-links a {
   color: var(--grigio-chiaro);
-  font-size: 0.8rem;
+  font-size: 0.875rem; 
   text-decoration: none;
+  transition: color 0.2s ease;
 }
  
 
@@ -396,7 +573,9 @@ h1, h2, h3, h4, h5, h6 {
     padding: 48px 0;
   }
  
-  .sezione-clienti .container {
+  .sezione-clienti .container,
+  .sezione-contatti .container, 
+  .sezione-faq .container {
     padding-left: 20px;
     padding-right: 20px;
   }
@@ -410,9 +589,7 @@ h1, h2, h3, h4, h5, h6 {
     padding: 32px 28px;
   }
  
-  .sezione-bottone {
-    margin-top: 40px;
-  }
+ 
 }
 
 /* Adattamento per dispositivi mobili */

@@ -4,7 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contatti | Il Falegname Cortese</title>
-
+  <meta name="description" content="Contatta Il Falegname Cortese a Santo Stefano Belbo per un preventivo gratuito o un sopralluogo nelle Langhe.">
+  <link rel="icon" href="Loghi/small/logo_bianco.png">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +16,7 @@
 
 <body>
 
-  <!-- MENU -->
+    <!-- MENU -->
   <header class="navbar-wrapper">
     <div class="navbar-row">
       <ul class="nav-links-row lang-menu">
@@ -24,17 +25,20 @@
         <li><a href="contatti-en.html">EN</a></li>
       </ul>
 
-      <div class="nav-left-space"></div>
-
       <div class="nav-brand-center">
         <a href="index.html" class="brand-link">
           <img src="Loghi/small/FC_logo_small_bianco_ritagliato.png" alt="il Falegname Cortese">
         </a>
       </div>
 
-      <nav class="nav-right-menu">
+      <button class="navbar-toggler-fc d-md-none" type="button" data-bs-toggle="collapse" data-bs-target="#menuMobile" aria-controls="menuMobile" aria-expanded="false" aria-label="Apri menu">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <nav class="nav-right-menu collapse d-md-flex" id="menuMobile">
         <ul class="nav-links-row">
-          <li><a href="chi-siamo.html">CHI SONO</a></li>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="chi-sono.html">CHI SONO</a></li>
           <li><a href="servizi.html">SERVIZI</a></li>
           <li><a href="contatti.html">CONTATTI</a></li>
         </ul>
@@ -42,14 +46,14 @@
     </div>
   </header>
 
-  
+  <main>
   <section class="sezione-contatti py-5">
     <div class="container">
 
       <div class="text-center mb-5">
         <h1 class="titolo-sezione mb-2">Parliamone insieme</h1>
-        <p class="sottotitolo-sezione">Un mobile su misura, un ambiente da rinnovare.
-Raccontaci la tua idea: le diamo forma, con cura.</p>
+        <p class="sottotitolo-sezione">Un mobile su misura, un ambiente da rinnovare. <br>
+        Raccontami la tua idea: le do forma, con cura.</p>
       </div>
 
      
@@ -61,7 +65,7 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
 <div class="card-contatto p-4 shadow-sm d-flex align-items-start gap-4">
   <i class="bi bi-geo-alt icona-contatto mt-1"></i>
   <div>
-    <h4 class="fw-bold mb-2">Indirizzo</h4>
+    <h2 class="fw-bold mb-2">Indirizzo</h2>
     <p class="mb-0">
       <a href="https://www.google.com/maps/place/Corso+Piave,+50,+12058+Santo+Stefano+Belbo+CN,+Italia/@44.7072621,8.225781,17z/data=!3m1!4b1!4m6!3m5!1s0x478789fc1a2aafa9:0x39604d650db422a!8m2!3d44.7072621!4d8.2283559!16s%2Fg%2F11c5jx44pt!5m1!1e4?entry=ttu" 
          target="_blank" rel="noopener noreferrer" class="link-contatto">
@@ -75,7 +79,7 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
   <div class="card-contatto p-4 shadow-sm d-flex align-items-start gap-4">
     <i class="bi bi-envelope icona-contatto mt-1"></i>
     <div>
-      <h4 class="fw-bold mb-2">Email</h4>
+      <h2 class="fw-bold mb-2">Email</h2>
       <p class="mb-0">
         <a href="mailto:info@ilfalegnamecortese.it" class="link-contatto">
           info@ilfalegnamecortese.it
@@ -88,7 +92,7 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
 <div class="card-contatto p-4 shadow-sm d-flex align-items-start gap-4">
   <i class="bi bi-telephone icona-contatto mt-1"></i>
   <div>
-    <h4 class="fw-bold mb-2">Telefono</h4>
+    <h2 class="fw-bold mb-2">Telefono</h2>
     <p class="mb-0">
       <a href="https://wa.me/393297366355" target="_blank" rel="noopener noreferrer" class="link-contatto">
         +39 329 736 6355
@@ -99,56 +103,56 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
 
 </div>
 
-        <!-- Colonna Destra: Form Preventivo -->
+        <!-- Form Preventivo -->
         <div class="col-lg-7">
           <div>
             <h2 class="titolo-sezione mb-2">Richiedi un preventivo gratuito</h2>
             
-            <p class="mb-4">Compila il form e ti ricontatteremo il prima possibile per discutere del tuo progetto.</p>
+            <p class="mb-4">Compila il form e ti ricontatterò il prima possibile per discutere del tuo progetto.</p>
 
-            <form action="https://formsubmit.co/beabianco04@gmail.com" method="POST">
-      
-      <input type="hidden" name="_subject" value="Nuova richiesta preventivo dal sito web!">
-      <input type="hidden" name="_autoresponse" value="Grazie per aver contattato Il Falegname Cortese! Abbiamo ricevuto la tua richiesta e ti risponderemo non appena possibile. A presto, Claudio.">
-      <input type="hidden" name="_template" value="table">
+            <form action="https://formsubmit.co/beatrice.bianco1@studenti.unimi.it" method="POST">
+              <input type="hidden" name="_next" value="https://bea-bianco.github.io/il-Falegname-Cortese/grazie.html">
+              <input type="hidden" name="_subject" value="Nuova richiesta preventivo dal sito web!">
+              <input type="hidden" name="_autoresponse" value="Grazie per aver contattato Il Falegname Cortese! Ho ricevuto la tua richiesta e ti risponderò non appena possibile. A presto, Claudio.">
+              <input type="hidden" name="_template" value="table">
+
               <div class="row g-3">
-        <div class="col-md-6">
-          
-          <input type="text" id="nome-cognome" name="Nome e Cognome" class="form-control campo-contatto" placeholder="Nome e Cognome *" required>
-        </div>
-        <div class="col-md-6">
-          
-          <input type="email" id="email" name="email" class="form-control campo-contatto" placeholder="Email *" required>
-        </div>
-        <div class="col-12">
-          
-          <textarea id="messaggio" name="Messaggio" class="form-control campo-contatto" rows="6" placeholder="Raccontaci la tua idea *" required></textarea>
-        </div>
-        <div class="col-12">
-          <p class="small text-left mb-3">* Campi obbligatori. I tuoi dati saranno trattati nel rispetto della privacy.</p>
-          <button type="submit" class="pulsante pulsante-rovere px-5">Invia Richiesta</button>
-        </div>
-      </div>
-    </form>
+                <div class="col-md-6">
+                  <input type="text" id="nome-cognome" name="Nome e cognome" class="form-control campo-contatto" placeholder="Nome e cognome *" required>
+                </div>
+                <div class="col-md-6">
+                  <input type="email" id="email" name="email" class="form-control campo-contatto" placeholder="Email *" required>
+                </div>
+                <div class="col-12">
+                  <textarea id="messaggio" name="Messaggio" class="form-control campo-contatto" rows="6" placeholder="Raccontami la tua idea *" required></textarea>
+                </div>
+                <div class="col-12">
+                  <div class="text-start mt-3">
+                    <p class="small mb-3">* Campi obbligatori. I tuoi dati saranno trattati nel rispetto della <a href="privacy.html" class="link-contatto d-inline">Privacy Policy</a>.</p>
+                    <button type="submit" class="pulsante pulsante-rovere">Invia richiesta</button>
+                  </div>
+                </div>
+              </div>
+            </form>
   </div>
 </div>
-
+  </div>
       
       <div class="row g-4">
 
-        <!-- Colonna 1: Card Mappa -->
+        <!--  Card Mappa -->
         <div class="col-lg-5">
           <div class="card-mappa h-100 shadow-sm">
             <div class="mappa-box">
-              <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2832.189524921847!2d8.225781!3d44.7072621!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478789fc1a2aafa9%3A0x39604d650db422a!2sCorso%20Piave%2C%2050%2C%2012058%20Santo%20Stefano%20Belbo%20CN!5e0!3m2!1sit!2sit!4v1711200000000!5m2!1sit!2sit" 
-                width="100%" 
-                height="100%" 
-                style="border:0;" 
-                allowfullscreen="" 
-                loading="lazy" 
-                referrerpolicy="no-referrer-when-downgrade">
-              </iframe>
+             <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2832.189524921847!2d8.225781!3d44.7072621!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478789fc1a2aafa9%3A0x39604d650db422a!2sCorso%20Piave%2C%2050%2C%2012058%20Santo%20Stefano%20Belbo%20CN!5e0!3m2!1sit!2sit!4v1711200000000!5m2!1sit!2sit" 
+              style="border:0; 
+              width: 100%; 
+              height: 100%;"
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
             </div>
             <div class="p-3 px-4">
               <a href="https://www.google.com/maps/place/Corso+Piave,+50,+12058+Santo+Stefano+Belbo+CN,+Italia/@44.7072621,8.225781,17z" target="_blank" rel="noopener noreferrer" class="link-card-mappa">
@@ -159,10 +163,10 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
           </div>
         </div>
 
-        <!-- Colonna 2: Perché sceglierci? -->
+        <!-- Perché scegliermi? -->
         <div class="col-lg-4">
           <div class="card-perche h-100 p-4 shadow-sm">
-            <h3 class="fw-bold mb-4">Perché sceglierci?</h3>
+            <h3 class="fw-bold mb-4">Perché scegliermi?</h3>
 
             <div class="d-flex align-items-start gap-3 mb-3">
               <i class="bi bi-check2 spunta-rovere"></i>
@@ -198,7 +202,7 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
           </div>
         </div>
 
-        <!-- Colonna 3: Instagram -->
+        <!-- ig -->
         <div class="col-lg-3">
           <div class="card-instagram h-100 p-4 shadow-sm">
             <div>
@@ -207,7 +211,7 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
               </div>
               <p class="occhiello-instagram mb-2">DIETRO OGNI PROGETTO</p>
               <h3 class="fw-bold mb-3">Il legno prende forma. Un dettaglio alla volta.</h3>
-              <p class="small mb-4">Lavorazioni, materiali e piccoli scorci di vita in laboratorio. Il nostro lavoro, visto da vicino.</p>
+              <p class="small mb-4">Lavorazioni, materiali e piccoli scorci di vita in laboratorio. Il mio lavoro, visto da vicino.</p>
             </div>
 
             <div class="footer-instagram pt-3">
@@ -225,18 +229,18 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
   </section>
 
   <!-- SEZIONE FAQ -->
-  <section class="sezione-faq py-5">
+  <section id="faq" class="sezione-faq py-5">
     <div class="container">
       <div class="row g-4 align-items-start">
 
-        <!-- Colonna Sinistra: Intestazione -->
+       
         <div class="col-lg-5">
           <p class="occhiello-faq mb-2">PRIMA DI COMINCIARE</p>
           <h2 class="titolo-sezione mb-3">Qualche risposta in più.</h2>
           <p class="mb-0">Ogni progetto è diverso.<br>Il primo passo è sempre ascoltarti.</p>
         </div>
 
-        <!-- Colonna Destra: Accordion con domande  -->
+        
         <div class="col-lg-7">
           <div class="accordion accordion-flush" id="accordionFAQ">
 
@@ -249,8 +253,7 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
               </h2>
               <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
                 <div class="accordion-body">
-                  Sì, sia la prima consulenza che il preventivo sono completamente gratuiti e senza impegno. Dopo aver ascoltato la tua idea, valutiamo insieme misure, materiali e finiture per proporti una soluzione chiara e su misura.
-                </div>
+                  Sì, sia il primo sopralluogo sia il preventivo sono completamente gratuiti e senza impegno. Dopo aver ascoltato la tua idea e preso le misure sul posto, valutiamo insieme materiali e finiture per proporti una soluzione chiara e su misura.                </div>
               </div>
             </div>
 
@@ -277,7 +280,7 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
               </h2>
               <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
                 <div class="accordion-body">
-                  Trattandosi di lavorazioni artigianali su misura in legno massello, i tempi variano in base alla complessità del progetto e alla disponibilità del materiale. In fase di preventivo definiamo sempre una tempistica chiara, dal laboratorio alla posa in opera.
+                  Trattandosi di lavorazioni artigianali su misura in legno massello, i tempi variano in base alla complessità del progetto e alla disponibilità del materiale. In fase di preventivo definisco sempre una tempistica chiara, dal laboratorio alla posa in opera.
                 </div>
               </div>
             </div>
@@ -291,7 +294,7 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
               </h2>
               <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
                 <div class="accordion-body">
-                  Certamente! Il laboratorio si trova a Santo Stefano Belbo in Corso Piave 50. Ti consigliamo di fissare prima un appuntamento telefonico o via email, così da poterti dedicare tutto il tempo necessario per mostrarti legni e campioni di finitura.
+                  Certamente! Il laboratorio si trova a Santo Stefano Belbo in Corso Piave 50. Ti consiglio di fissare prima un appuntamento per telefono o via email, così da poterti dedicare tutto il tempo necessario per mostrarti legni e campioni di finitura.
                 </div>
               </div>
             </div>
@@ -303,6 +306,21 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
     </div>
   </section>
 
+
+<div class="container pb-5">
+  <img src="foto/falegnameria.jpg" 
+       alt="Il laboratorio di Claudio Cortese a Santo Stefano Belbo" 
+       class="img-fluid w-100 rounded-4 shadow-sm object-fit-cover" 
+       style="max-height: 360px;">
+</div>
+
+
+
+
+
+
+
+  </main>
   <!-- FOOTER -->
   <footer class="footer-fc py-5 pb-2">
     <div class="container">
@@ -312,19 +330,18 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
           <a href="index.html" class="d-inline-block">
             <img src="Loghi/FC_logo_bianco.png" alt="il Falegname Cortese" class="img-fluid mb-3" style="max-height: 50px;">
           </a>
-          <p class="mb-1 small">La capacità di trovare stupore negli occhi dei</p>
-          <p class="mb-0 small">clienti è essenziale nel processo della creatività</p>
+          <p class="mb-0 small">La capacità di trovare stupore negli occhi dei clienti è essenziale nel processo della creatività.</p>
         </div>
 
-        <!-- colonna 1 -->
+       
         <div class="col-6 col-md-2">
-          <h6 class="fw-bold mb-3 text-uppercase">ESPLORA</h6>
+          <h2 class="fw-bold mb-3 text-uppercase">ESPLORA</h2>
           <ul class="nav flex-column footer-links list-unstyled m-0 p-0">
             <li class="nav-item mb-2">
               <a href="index.html" class="nav-link p-0 small">Home</a>
             </li>
             <li class="nav-item mb-2">
-              <a href="chi-siamo.html" class="nav-link p-0 small">Chi sono</a>
+              <a href="chi-sono.html" class="nav-link p-0 small">Chi sono</a>
             </li>
             <li class="nav-item mb-2">
               <a href="servizi.html" class="nav-link p-0 small">Servizi</a>
@@ -335,24 +352,24 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
           </ul>
         </div>
 
-        <!-- colonna 2 -->
+        
         <div class="col-6 col-md-3 d-flex flex-column">
-          <h6 class="fw-bold mb-3 text-uppercase">RESTIAMO IN CONTATTO</h6>
+          <h2 class="fw-bold mb-3 text-uppercase">RESTIAMO IN CONTATTO</h2>
           <div class="mb-2">
             <a href="https://www.instagram.com/ilfalegnamecortese/" target="_blank" rel="noopener noreferrer" class="footer-social-link text-decoration-none small d-inline-flex align-items-center gap-1 position-relative" style="z-index: 10;">
               <span>Instagram</span>
               <i class="bi bi-arrow-up-right"></i>
             </a>
           </div>
-          <p class="small mb-2">Storie, dettagli e nuovi progetti del nostro laboratorio</p>
+          <p class="small mb-2">Storie, dettagli e nuovi progetti del mio laboratorio</p>
           <div class="legal-links mt-auto">
             <a href="privacy.html">Privacy e Cookie Policy</a>
           </div>
         </div>
 
-        <!-- colonna 3 -->
+        
         <div class="col-md-3 text-start">
-          <h6 class="fw-bold mb-3 text-uppercase">IN BOTTEGA</h6>
+          <h2 class="fw-bold mb-3 text-uppercase">IN LABORATORIO</h2>
           <ul class="list-unstyled mb-0">
             <li class="mb-2">
               <a href="mailto:info@ilfalegnamecortese.it" class="footer-contact-item text-decoration-none small d-flex align-items-center gap-2">
@@ -368,7 +385,7 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
             </li>
             <li>
               <a href="https://www.google.com/maps/place/Corso+Piave,+50,+12058+Santo+Stefano+Belbo+CN,+Italia/@44.7072621,8.225781,17z/data=!3m1!4b1!4m6!3m5!1s0x478789fc1a2aafa9:0x39604d650db422a!8m2!3d44.7072621!4d8.2283559!16s%2Fg%2F11c5jx44pt!5m1!1e4?entry=ttu" 
-                 target="_blank" rel="noopener noreferrer" class="footer-contact-item text-decoration-none small d-flex align-items-center gap-2 text-nowrap">
+                 target="_blank" rel="noopener noreferrer" class="footer-contact-item text-decoration-none small d-flex align-items-center gap-2">
                 <i class="bi bi-geo-alt"></i>
                 <span>Corso Piave 50, Santo Stefano Belbo (CN)</span>
               </a>
@@ -385,5 +402,22 @@ Raccontaci la tua idea: le diamo forma, con cura.</p>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+  <!-- COOKIE BANNER -->
+<div id="cookieBanner" class="cookie-banner">
+  <div class="container d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+    <p class="mb-0 small">
+      Questo sito utilizza cookie tecnici e servizi di terze parti per migliorare la navigazione.
+      Leggi la <a href="privacy.html" class="cookie-link">Privacy e cookie policy</a>.
+    </p>
+    <div class="d-flex gap-2">
+      <button type="button" class="pulsante pulsante-rovere" onclick="chiudiCookie()">Ho capito</button>
+    </div>
+  </div>
+</div>
+
+  <script src="script.js"></script>
 </body>
+
 </html>

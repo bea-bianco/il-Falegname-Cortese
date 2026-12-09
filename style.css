@@ -1,16 +1,13 @@
-/*per collegare il css a html scrivi es. footer qua e in html: <footer class="footer">*/
+/*per collegare il css a html scrivi es. .footer qua e in html: <footer class="footer">*/
  
 /* COLORI E MISURE qua fisse poi in tutto il css scrivo solo var(--nome) al posto del codice colore */
  
 :root {
   --marrone: #6A3F19;          
   --rovere: #C8993F;             
-  --rovere-hover: #D3A146;       
-  --oro-bottone: #B77E19;        
+  --rovere-hover: #D3A146;               
   --oro-bottone-hover: #96640F;
-  --verde: #9A9A3D;              
-  --verde-hover: #84842F;
-  --beige: #DBBD88;              
+  --verde: #9A9A3D;                          
   --crema: #E5DACD;              
   --testo: #333333;
   --testo-bianco:#FFFFFF;
@@ -55,10 +52,7 @@ h1, h2, h3, h4, h5, h6 {
   box-sizing: border-box;
 }
  
-/* Colonna vuota a sinistra*/
-.nav-left-space {
-  flex: 1;
-}
+
  
 .nav-brand-center {
   position: absolute; 
@@ -90,6 +84,7 @@ h1, h2, h3, h4, h5, h6 {
   display: flex;
   justify-content: flex-end;
 }
+
  
 .nav-links-row {
   display: flex;
@@ -139,9 +134,7 @@ h1, h2, h3, h4, h5, h6 {
  
 /* Hover per le pagine linkate */
 .nav-links-row a:hover,
-.nav-left-space a:hover,
 .footer-links .nav-link:hover,
-.footer-fc h6 a:hover,
 .footer-social-link:hover,
 .footer-contact-item:hover,
 .legal-links a:hover,
@@ -189,8 +182,7 @@ h1, h2, h3, h4, h5, h6 {
 /* sezione alcuni dei nostri numeri*/
 .sezione-numeri {
   background-color: var(--marrone);
-  padding: 64px 0;
-  color: var(--testo-bianco)
+  color: var(--testo-bianco);
 }
 
 .card-numeri {
@@ -201,12 +193,13 @@ h1, h2, h3, h4, h5, h6 {
   min-height: 180px;
 }
 
-.numero-stat {
+.numero-stat,
+.numero-metodo {
   font-family: 'Agdasima', sans-serif;
   font-size: 4rem;
   line-height: 1;
   font-weight: 700;
-  color: var(--testo);
+  color: var(--rovere);
 }
 
 
@@ -218,7 +211,7 @@ h1, h2, h3, h4, h5, h6 {
 .sezione-clienti,
 .sezione-contatti {
   background-color: var(--crema);
-  padding: 64px 0;
+ 
 }
  
 .sezione-numeri .container, 
@@ -247,12 +240,19 @@ h1, h2, h3, h4, h5, h6 {
 .card-perche {
   background-color: var(--bianco);
   border-radius: 20px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.sezione-intestazione {
-  text-align: center;
-  margin-bottom: 60px;
+.card-cliente:hover,
+.card-recensioni:hover,
+.card-perche:hover,
+.card-contatto:hover,
+.card-instagram:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(106, 63, 25, 0.12) !important;
 }
+
+
  
 .titolo-sezione {
   margin: 0 0 12px;
@@ -264,7 +264,6 @@ h1, h2, h3, h4, h5, h6 {
   margin: 0;
   font-size: 18px;
 }
-
 
 /* Titoli e sottotitoli bianchi solo nelle sezioni marroni */
 .sezione-numeri .titolo-sezione,
@@ -321,12 +320,10 @@ display: flex;
 
 .sezione-recensioni {
   background-color: var(--marrone); /*!!!!!!!!!!!!!!*/
-  padding-top: 50px;
-	padding-bottom: 50px; 
-  
+
 }
-.card-recensioni .card-body p:first-child, 
-.card-cliente .card-icon {
+.card-recensioni 
+.card-body p:first-child {
   color: var(--rovere);
   font-size: 1.8rem;      /* impostazioni stelle recensioni  */
   letter-spacing: 3px;    
@@ -347,6 +344,41 @@ display: flex;
 	padding-bottom: 50px; 
 }
 
+/* SEZIONE SERVIZI - GALLERIA LAVORI */
+.pulsante-categoria {
+  background-color: var(--bianco);
+  border-color: var(--marrone);
+  color: var(--marrone);
+}
+
+.nav-pills .pulsante-categoria:hover,
+.nav-pills .pulsante-categoria.active {
+  background-color: var(--rovere);
+  border-color: var(--rovere);
+  color: var(--bianco);
+}
+
+.foto-lavoro {
+  height: 480px;
+  object-fit: cover;
+  cursor: pointer;
+}
+
+.freccia-carosello {
+  width: 40px;
+  height: 40px;
+  background-color: var(--marrone);
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--bianco);
+  opacity: 0.9;
+}
+
+.freccia-carosello:hover {
+  background-color: var(--rovere);
+  color: var(--bianco);
+}
 
 
 
@@ -360,7 +392,7 @@ display: flex;
   font-size: 1.6rem;
 }
 
-/* Campi del form coerenti con le card bianche */
+
 .campo-contatto {
   background-color: var(--bianco);
   color: var(--testo);
@@ -401,7 +433,7 @@ display: flex;
   color: var(--marrone);
 }
 
-/* Card Instagram marrone (riprende sezione recensioni e footer) */
+/* Card Instagram marrone*/
 .card-instagram {
   background-color: var(--marrone);
   color: var(--bianco);
@@ -409,6 +441,7 @@ display: flex;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .cerchio-instagram {
@@ -455,7 +488,7 @@ display: flex;
 /* Accordion FAQ */
 .sezione-faq {
   border-top: 1px solid rgba(106, 63, 25, 0.15);
-  padding-top: 48px;
+
 }
 
 .occhiello-faq {
@@ -498,14 +531,14 @@ display: flex;
  
  
 /*qua in avanti footer*/
- .footer-fc h6 {
+.footer-fc h2 {
   font-family: 'Agdasima', sans-serif;
+  font-size: 1rem;
   letter-spacing: 1px;
   color: var(--bianco);
 }
 
-.nav-links-row a,
-.nav-left-space a {
+.nav-links-row a {
   text-decoration: none;
   color: var(--bianco);
   font-family: 'Agdasima', sans-serif;
@@ -535,7 +568,6 @@ display: flex;
  
  
 .legal-links {
-  margin-top: 0px;
   line-height: 1.5;
 }
  
@@ -562,50 +594,87 @@ display: flex;
 }
  
  
- 
-
- 
-/* mobile: sezione clienti */
-@media (max-width: 767px) {
- .sezione-numeri .container,
-  .sezione-clienti .container,
-.sezione-recensioni .container {
-    padding: 48px 0;
-  }
- 
-  .sezione-clienti .container,
-  .sezione-contatti .container, 
-  .sezione-faq .container {
-    padding-left: 20px;
-    padding-right: 20px;
-  }
- 
-  .sezione-intestazione {
-    margin-bottom: 36px;
-  }
- 
-  .card-cliente {
-    min-height: 0;
-    padding: 32px 28px;
-  }
- 
- 
+ /* COOKIE BANNER */
+.cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--marrone);
+  color: var(--bianco);
+  padding: 16px 0;
+  z-index: 2000;
+  border-top: 2px solid var(--rovere);
 }
 
-/* Adattamento per dispositivi mobili */
-@media (max-width: 820px) {
+.cookie-link {
+  color: var(--rovere);
+  text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+ 
+/* Pulsante hamburger nascosto su desktop */
+.navbar-toggler-fc {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--bianco);
+  font-size: 2rem;
+  line-height: 1;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+/* Navbar telefono con hamburger */
+@media (max-width: 767px) {
   .navbar-row {
-    flex-direction: column;
-    padding: 12px 16px;
-    gap: 12px;
-  }
-  .nav-left-space {
-    display: none;
-  }
-  .nav-links-row {
-    gap: 16px;
     flex-wrap: wrap;
+    padding: 12px 20px;
+  }
+
+
+  .nav-brand-center {
+    position: static;
+    transform: none;
+    order: 1;
+  }
+
+  .brand-link img {
+    height: 44px;
+  }
+
+  .lang-menu {
+    order: 2;
+    margin-left: auto;
+    margin-right: 12px;
+  }
+
+  .navbar-toggler-fc {
+    display: block;
+    order: 3;
+  }
+
+  .nav-right-menu {
+    order: 4;
+    flex: 1 0 100%;
     justify-content: center;
+    padding-top: 14px;
+    margin-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .nav-right-menu .nav-links-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
   }
 }
 

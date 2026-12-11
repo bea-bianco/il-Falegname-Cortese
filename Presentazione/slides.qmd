@@ -1,0 +1,179 @@
+---
+title: "Il Falegname Cortese"
+subtitle: "From an offline workshop to a coordinated web presence"
+author: "Beatrice Bianco"
+theme: beige
+slideNumber: true
+center: false
+width: 1280
+height: 720
+---
+
+## A Real Project
+
+<!-- per salvare: terminal: pandoc --standalone --from markdown --to revealjs slides.qmd -o index.html --css slide.css -->
+
+- **The client:** My uncle’s carpentry workshop in Santo Stefano Belbo (Langhe, Piedmont)
+- **Starting point:** No website, no Google Maps pin, only a neglected Instagram profile (`@ilfalegnamecortese`)
+- **The goal:** Build a complete digital presence ready to go live right after the exam feedback
+
+---
+
+## Brand Identity: Palette, Typography & Logo
+
+- **Palette:** Warm Walnut (`#6A3F19`), Golden Oak (`#C8993F`), Warm Cream (`#E5DACD`)
+- **Typography:** *Agdasima* for headings + *DM Sans* for readable body copy
+- **Vector Logo:** The business didn't even have a clean PNG file; I redrew the logo in vector format for web and social use
+
+![](./immagini/Palette.png){height=340px} ![](./immagini/Logo.png){height=340px}
+
+---
+
+## Brand Book: Tone of Voice
+
+- **Direct & Personal ("tu"):** Warm, clear, and unpretentious language reflecting how Claudio actually speaks with clients in the workshop
+- **Grounded in Craftsmanship:** Concrete explanations of wood types, custom measurements, and finishes rather than generic marketing slogans
+
+![](./immagini/Tone-of-voice.png){height=420px}
+
+---
+
+## Brand Book: SWOT Analysis, Philosophy & Values
+
+- **Philosophy & Values:** Made to measure quality, respect for solid wood, direct relationship with the craftsman, and punctuality on site
+- **SWOT Analysis:** Balancing artisanal strengths (custom doors, windows, restorations) and local Langhe opportunities (international buyers, wineries) against a small team structure
+
+![](./immagini/SWOT.png){height=380px} ![](./immagini/filosofia-target.png){height=380px}
+
+---
+
+## Starting Point: Only Instagram
+
+- **Initial Situation:** Before this project, `@ilfalegnamecortese` was the only online trace of the business
+- **Main Limits:** Scarce and irregular posts, no clear positioning, no bio with contact details, and no website or map to send interested clients to
+
+
+![](./immagini/before_ig.jpeg){height=380px}
+
+---
+
+## Local Presence: Google Maps
+
+- **First Concrete Step:** Created the Google Business Profile from scratch before working on Instagram
+- **Why First:** Gives the workshop an official pin in Santo Stefano Belbo, opening hours, direct navigation, and a place to collect verified client reviews
+- **Website Integration:** Embedded directly in the Contact page so visitors can open directions in their maps app with one click
+
+![](./immagini/google_maps.png){height=380px} ![](./immagini/recensione.jpeg){height=380px} ![](./immagini/recensione_2.jpeg){height=380px}
+ 
+---
+
+## Instagram Relaunch & Notion Editorial Plan
+
+- **Profile Setup:** Updated bio linking to Google Maps (in the future to the website), organized highlights (*Porte*, *Finestre*, *Work in progress*), and clean 3x3 grid
+- **Notion Workflow:** Planned content ideas, formats (Reels and carousels), captions, and publishing dates in advance
+
+![](./immagini/content_ideation.png){height=380px} ![](./immagini/ig_after.jpeg){height=360px} ![](./immagini/posts.png){height=360px} ![](./immagini/caption.jpeg){height=360px}
+
+---
+
+## Prototyping with Figma Before Coding
+
+- **Wireframing First:** Tested page layouts and section hierarchy on Figma before writing HTML and CSS
+- **User Flow:** Defined how visitors move from the hero section and workshop numbers to services, work gallery, and quote request smoothly
+
+![](./immagini/01_home_page_zio.png){height=380px} ![](./immagini/chi_sono.png){height=380px}  ![](./immagini/servizi.png){height=380px} ![](./immagini/contatti.png){height=380px}
+
+---
+
+## Website Architecture & Bilingual Choice
+
+- **Why IT & EN:** Many international buyers and expats renovate houses and farmhouses in the Langhe area
+- **Multi-Page Structure (6 pages x 2 languages):**
+  - **Home (`index.html`):** Value proposition, scroll triggered stats (15 years, 500 works), client sectors, reviews
+  - **About (`chi-sono.html`):** Claudio's story, values, and 4 step work process (`#metodo`)
+  - **Services (`servizi.html`):** Custom doors, windows, restorations, and filterable gallery (`#lavori`)
+  - **Contacts (`contatti.html`):** Direct channels, quote form, interactive map, and FAQ accordion (`#faq`)
+  - **Legal & Confirmation:** GDPR Privacy & Cookie Policy (`privacy.html`) and Thank You page (`grazie.html`)
+- **Responsive Navigation:** Desktop bar with centered logo, collapsing into a mobile hamburger menu to save space
+
+![](./immagini/menu.png){width=900px}
+
+![](./immagini/menu_mobile.png){height=180px} ![](./immagini/hamburger.png){height=180px}
+
+---
+
+## Building Trust & Conversion Flow
+
+- **Social Proof & Real Work:** Verified Google reviews paired with a categorized gallery (Doors, Windows, Furniture) so visitors see real craftsmanship
+- **Answering Doubts Before Contact:** Placed the FAQ accordion right below the contact form in `contatti.html` to answer common doubts before sending a request
+- **Clear Channels:** Clickable phone, email, WhatsApp link, and `POST` contact form wired to `formsubmit.co`
+
+![](./immagini/reviews.png){height=180px} ![](./immagini/work.png){height=180px}
+
+![](./immagini/faq.png){height=180px} ![](./immagini/form.png){height=180px}
+
+---
+
+## Technical Implementation & JavaScript
+
+- **Front End Stack:** Hand coded HTML5, external CSS (`style.css` with `:root` color variables), and Bootstrap 5.3.8 (no CMS used)
+- **JavaScript (`script.js`):**
+  - **Cookie Banner (`sessionStorage`):** Clicking *"Ho capito"* / *"Got it"* hides the banner and remembers the choice across all pages during the session
+  - **Animated Counters (`scroll` event):** Reads `data-valore` (`15`, `500`, `300`) and animates the numbers via `setInterval` when scrolling into `.sezione-numeri`
+  - **Gallery Zoom (`apriFoto()`):** Opens full-size work photos inside a Bootstrap Modal
+- **Validation & SEO:** Page-specific `<title>` and meta descriptions, W3C HTML/CSS validated
+
+![](./immagini/cookie.png){height=95px}
+
+![](./immagini/numbers.png){height=95px} ![](./immagini/work_zoom.png){height=95px} ![](./immagini/head.png){height=95px}
+
+---
+
+## Future Goals & Going Live
+
+- **Domain & Official Email:** Registering "`ilfalegnamecortese.it`" and activating "`info@ilfalegnamecortese.it`"
+- **Live Form & Auto-Reply:** Switching `formsubmit.co` from my test email to Claudio's official address with an automatic confirmation reply and redirect to `grazie.html`
+- **Channels Growth:** Keeping Instagram and WhatsApp active, adding email follow ups for quotes
+
+![](./immagini/dominio_aruba.png){height=200px} ![](./immagini/thanks.png){height=200px}
+
+---
+
+## Before & After: Complete Transformation
+
+- **Before:** An isolated, neglected Instagram profile with no search visibility or contact flow
+- **After:** A coordinated digital ecosystem connecting Google Maps, a bilingual website with quote form, and an organized Instagram presence
+
+![](./immagini/b_after.png){height=360px}
+
+---
+
+## Lessons Learnt
+
+- Starting from the Brand Book, Notion, and Figma saved huge time when writing HTML and CSS
+- Structuring pages around real customer doubts (like moving FAQs into the Contact page) works better than generic filler text
+- Understanding how layout, responsive grids, JavaScript, and external services connect in real code without relying on a CMS
+
+---
+
+## Credits & Software Used
+
+- **Code & Version Control:** Visual Studio Code, Pandoc + Reveal.js (for these slides), Git & GitHub Pages
+- **Design & Planning:** Figma (Brand Book & wireframes and final collage), Notion (editorial calendar)
+- **Libraries & Fonts:** Bootstrap 5.3.8, Bootstrap Icons 1.11.3, Lucide Icons (wine icon), Google Fonts (*Agdasima* & *DM Sans*)
+- **Third Party Services & Assets:** FormSubmit, Google Maps embed, verified Google reviews, and workshop photos/logos redesigned by Beatrice Bianco
+
+---
+
+## AI Use Declaration
+
+- **Tools used:** Gemini and Claude
+- **What I did myself:** Project concept, visual identity, brand book, vector logo redesign, color palette, typography, Google Maps setup, Instagram relaunch and Notion editorial plan, Figma wireframes, graphic assets, and the final assembly and customization of every section of the site
+- **How AI helped me:**
+  - Starting from layout structures and CSS rules adapted from a previous web development exam and W3Schools, I used AI to understand how to write new implementations and JavaScript features (modal gallery, scroll counters, session cookie banner)
+  - Debugging syntax errors and fixing W3C validation warnings
+  - Translating the Italian pages into English, then proofreading and refining the English texts
+- Chat logs are saved and available upon request
+
+**Thank you for your attention!**  
+Live site: `https://bea-bianco.github.io/il-Falegname-Cortese/`

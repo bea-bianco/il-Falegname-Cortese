@@ -48,3 +48,11 @@ function controllaScrollNumeri() {
 
 window.addEventListener("scroll", controllaScrollNumeri);
 controllaScrollNumeri();
+
+
+// ingrandisce  le foto nella pagina Servizi
+function apriFoto(percorso) {
+  document.getElementById("fotoGrande").src = percorso;
+  const finestra = new bootstrap.Modal(document.getElementById("modalFoto"));
+  finestra.show();
+}

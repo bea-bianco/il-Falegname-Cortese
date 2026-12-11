@@ -1,0 +1,19 @@
+html body .reveal .slides {
+  font-size: 24px;
+}
+
+html body .reveal .slides section {
+  text-align: center;
+  padding-top: 15px;
+}
+
+html body .reveal .slides section h2 {
+  font-size: 1.4em;
+  margin-bottom: 0.45em;
+  text-align: center;
+}
+
+html body .reveal .slides section li {
+  margin-bottom: 0.3em;
+  line-height: 1.28;
+}

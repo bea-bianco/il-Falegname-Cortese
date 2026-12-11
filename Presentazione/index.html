@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="generator" content="pandoc">
+  <meta name="author" content="Beatrice Bianco">
+  <title>Il Falegname Cortese</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@^6/dist/reset.css">
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@^6/dist/reveal.css">
+  <style>
+    .reveal .sourceCode {  /* see #7635 */
+      overflow: visible;
+    }
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js@^6/dist/theme/beige.css" id="theme">
+  <link rel="stylesheet" href="slide.css"/>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide">
+  <h1 class="title">Il Falegname Cortese</h1>
+  <p class="subtitle">From an offline workshop to a coordinated web
+presence</p>
+  <p class="author">Beatrice Bianco</p>
+</section>
+
+<section id="a-real-project" class="slide level2">
+<h2>A Real Project</h2>
+<!-- per salvare: terminal: pandoc --standalone --from markdown --to revealjs slides.qmd -o index.html --css slide.css -->
+<ul>
+<li><strong>The client:</strong> My uncle’s carpentry workshop in Santo
+Stefano Belbo (Langhe, Piedmont)</li>
+<li><strong>Starting point:</strong> No website, no Google Maps pin,
+only a neglected Instagram profile
+(<code>@ilfalegnamecortese</code>)</li>
+<li><strong>The goal:</strong> Build a complete digital presence ready
+to go live right after the exam feedback</li>
+</ul>
+</section>
+<section id="brand-identity-palette-typography-logo"
+class="slide level2">
+<h2>Brand Identity: Palette, Typography &amp; Logo</h2>
+<ul>
+<li><strong>Palette:</strong> Warm Walnut (<code>#6A3F19</code>), Golden
+Oak (<code>#C8993F</code>), Warm Cream (<code>#E5DACD</code>)</li>
+<li><strong>Typography:</strong> <em>Agdasima</em> for headings + <em>DM
+Sans</em> for readable body copy</li>
+<li><strong>Vector Logo:</strong> The business didn’t even have a clean
+PNG file; I redrew the logo in vector format for web and social use</li>
+</ul>
+<p><img data-src="./immagini/Palette.png" height="340" /> <img
+data-src="./immagini/Logo.png" height="340" /></p>
+</section>
+<section id="brand-book-tone-of-voice" class="slide level2">
+<h2>Brand Book: Tone of Voice</h2>
+<ul>
+<li><strong>Direct &amp; Personal (“tu”):</strong> Warm, clear, and
+unpretentious language reflecting how Claudio actually speaks with
+clients in the workshop</li>
+<li><strong>Grounded in Craftsmanship:</strong> Concrete explanations of
+wood types, custom measurements, and finishes rather than generic
+marketing slogans</li>
+</ul>
+<p><img data-src="./immagini/Tone-of-voice.png" height="420" /></p>
+</section>
+<section id="brand-book-swot-analysis-philosophy-values"
+class="slide level2">
+<h2>Brand Book: SWOT Analysis, Philosophy &amp; Values</h2>
+<ul>
+<li><strong>Philosophy &amp; Values:</strong> Made to measure quality,
+respect for solid wood, direct relationship with the craftsman, and
+punctuality on site</li>
+<li><strong>SWOT Analysis:</strong> Balancing artisanal strengths
+(custom doors, windows, restorations) and local Langhe opportunities
+(international buyers, wineries) against a small team structure</li>
+</ul>
+<p><img data-src="./immagini/SWOT.png" height="380" /> <img
+data-src="./immagini/filosofia-target.png" height="380" /></p>
+</section>
+<section id="starting-point-only-instagram" class="slide level2">
+<h2>Starting Point: Only Instagram</h2>
+<ul>
+<li><strong>Initial Situation:</strong> Before this project,
+<code>@ilfalegnamecortese</code> was the only online trace of the
+business</li>
+<li><strong>Main Limits:</strong> Scarce and irregular posts, no clear
+positioning, no bio with contact details, and no website or map to send
+interested clients to</li>
+</ul>
+<p><img data-src="./immagini/before_ig.jpeg" height="380" /></p>
+</section>
+<section id="local-presence-google-maps" class="slide level2">
+<h2>Local Presence: Google Maps</h2>
+<ul>
+<li><strong>First Concrete Step:</strong> Created the Google Business
+Profile from scratch before working on Instagram</li>
+<li><strong>Why First:</strong> Gives the workshop an official pin in
+Santo Stefano Belbo, opening hours, direct navigation, and a place to
+collect verified client reviews</li>
+<li><strong>Website Integration:</strong> Embedded directly in the
+Contact page so visitors can open directions in their maps app with one
+click</li>
+</ul>
+<p><img data-src="./immagini/google_maps.png" height="380" /> <img
+data-src="./immagini/recensione.jpeg" height="380" /> <img
+data-src="./immagini/recensione_2.jpeg" height="380" /></p>
+</section>
+<section id="instagram-relaunch-notion-editorial-plan"
+class="slide level2">
+<h2>Instagram Relaunch &amp; Notion Editorial Plan</h2>
+<ul>
+<li><strong>Profile Setup:</strong> Updated bio linking to Google Maps
+(in the future to the website), organized highlights (<em>Porte</em>,
+<em>Finestre</em>, <em>Work in progress</em>), and clean 3x3 grid</li>
+<li><strong>Notion Workflow:</strong> Planned content ideas, formats
+(Reels and carousels), captions, and publishing dates in advance</li>
+</ul>
+<p><img data-src="./immagini/content_ideation.png" height="380" /> <img
+data-src="./immagini/ig_after.jpeg" height="360" /> <img
+data-src="./immagini/posts.png" height="360" /> <img
+data-src="./immagini/caption.jpeg" height="360" /></p>
+</section>
+<section id="prototyping-with-figma-before-coding" class="slide level2">
+<h2>Prototyping with Figma Before Coding</h2>
+<ul>
+<li><strong>Wireframing First:</strong> Tested page layouts and section
+hierarchy on Figma before writing HTML and CSS</li>
+<li><strong>User Flow:</strong> Defined how visitors move from the hero
+section and workshop numbers to services, work gallery, and quote
+request smoothly</li>
+</ul>
+<p><img data-src="./immagini/01_home_page_zio.png" height="380" /> <img
+data-src="./immagini/chi_sono.png" height="380" /> <img
+data-src="./immagini/servizi.png" height="380" /> <img
+data-src="./immagini/contatti.png" height="380" /></p>
+</section>
+<section id="website-architecture-bilingual-choice"
+class="slide level2">
+<h2>Website Architecture &amp; Bilingual Choice</h2>
+<ul>
+<li><strong>Why IT &amp; EN:</strong> Many international buyers and
+expats renovate houses and farmhouses in the Langhe area</li>
+<li><strong>Multi-Page Structure (6 pages x 2 languages):</strong>
+<ul>
+<li><strong>Home (<code>index.html</code>):</strong> Value proposition,
+scroll triggered stats (15 years, 500 works), client sectors,
+reviews</li>
+<li><strong>About (<code>chi-sono.html</code>):</strong> Claudio’s
+story, values, and 4 step work process (<code>#metodo</code>)</li>
+<li><strong>Services (<code>servizi.html</code>):</strong> Custom doors,
+windows, restorations, and filterable gallery
+(<code>#lavori</code>)</li>
+<li><strong>Contacts (<code>contatti.html</code>):</strong> Direct
+channels, quote form, interactive map, and FAQ accordion
+(<code>#faq</code>)</li>
+<li><strong>Legal &amp; Confirmation:</strong> GDPR Privacy &amp; Cookie
+Policy (<code>privacy.html</code>) and Thank You page
+(<code>grazie.html</code>)</li>
+</ul></li>
+<li><strong>Responsive Navigation:</strong> Desktop bar with centered
+logo, collapsing into a mobile hamburger menu to save space</li>
+</ul>
+<p><img data-src="./immagini/menu.png" width="900" /></p>
+<p><img data-src="./immagini/menu_mobile.png" height="180" /> <img
+data-src="./immagini/hamburger.png" height="180" /></p>
+</section>
+<section id="building-trust-conversion-flow" class="slide level2">
+<h2>Building Trust &amp; Conversion Flow</h2>
+<ul>
+<li><strong>Social Proof &amp; Real Work:</strong> Verified Google
+reviews paired with a categorized gallery (Doors, Windows, Furniture) so
+visitors see real craftsmanship</li>
+<li><strong>Answering Doubts Before Contact:</strong> Placed the FAQ
+accordion right below the contact form in <code>contatti.html</code> to
+answer common doubts before sending a request</li>
+<li><strong>Clear Channels:</strong> Clickable phone, email, WhatsApp
+link, and <code>POST</code> contact form wired to
+<code>formsubmit.co</code></li>
+</ul>
+<p><img data-src="./immagini/reviews.png" height="180" /> <img
+data-src="./immagini/work.png" height="180" /></p>
+<p><img data-src="./immagini/faq.png" height="180" /> <img
+data-src="./immagini/form.png" height="180" /></p>
+</section>
+<section id="technical-implementation-javascript" class="slide level2">
+<h2>Technical Implementation &amp; JavaScript</h2>
+<ul>
+<li><strong>Front End Stack:</strong> Hand coded HTML5, external CSS
+(<code>style.css</code> with <code>:root</code> color variables), and
+Bootstrap 5.3.8 (no CMS used)</li>
+<li><strong>JavaScript (<code>script.js</code>):</strong>
+<ul>
+<li><strong>Cookie Banner (<code>sessionStorage</code>):</strong>
+Clicking <em>“Ho capito”</em> / <em>“Got it”</em> hides the banner and
+remembers the choice across all pages during the session</li>
+<li><strong>Animated Counters (<code>scroll</code> event):</strong>
+Reads <code>data-valore</code> (<code>15</code>, <code>500</code>,
+<code>300</code>) and animates the numbers via <code>setInterval</code>
+when scrolling into <code>.sezione-numeri</code></li>
+<li><strong>Gallery Zoom (<code>apriFoto()</code>):</strong> Opens
+full-size work photos inside a Bootstrap Modal</li>
+</ul></li>
+<li><strong>Validation &amp; SEO:</strong> Page-specific
+<code>&lt;title&gt;</code> and meta descriptions, W3C HTML/CSS
+validated</li>
+</ul>
+<p><img data-src="./immagini/cookie.png" height="95" /></p>
+<p><img data-src="./immagini/numbers.png" height="95" /> <img
+data-src="./immagini/work_zoom.png" height="95" /> <img
+data-src="./immagini/head.png" height="95" /></p>
+</section>
+<section id="future-goals-going-live" class="slide level2">
+<h2>Future Goals &amp; Going Live</h2>
+<ul>
+<li><strong>Domain &amp; Official Email:</strong> Registering
+“<code>ilfalegnamecortese.it</code>” and activating
+“<code>info@ilfalegnamecortese.it</code>”</li>
+<li><strong>Live Form &amp; Auto-Reply:</strong> Switching
+<code>formsubmit.co</code> from my test email to Claudio’s official
+address with an automatic confirmation reply and redirect to
+<code>grazie.html</code></li>
+<li><strong>Channels Growth:</strong> Keeping Instagram and WhatsApp
+active, adding email follow ups for quotes</li>
+</ul>
+<p><img data-src="./immagini/dominio_aruba.png" height="200" /> <img
+data-src="./immagini/thanks.png" height="200" /></p>
+</section>
+<section id="before-after-complete-transformation" class="slide level2">
+<h2>Before &amp; After: Complete Transformation</h2>
+<ul>
+<li><strong>Before:</strong> An isolated, neglected Instagram profile
+with no search visibility or contact flow</li>
+<li><strong>After:</strong> A coordinated digital ecosystem connecting
+Google Maps, a bilingual website with quote form, and an organized
+Instagram presence</li>
+</ul>
+<p><img data-src="./immagini/b_after.png" height="360" /></p>
+</section>
+<section id="lessons-learnt" class="slide level2">
+<h2>Lessons Learnt</h2>
+<ul>
+<li>Starting from the Brand Book, Notion, and Figma saved huge time when
+writing HTML and CSS</li>
+<li>Structuring pages around real customer doubts (like moving FAQs into
+the Contact page) works better than generic filler text</li>
+<li>Understanding how layout, responsive grids, JavaScript, and external
+services connect in real code without relying on a CMS</li>
+</ul>
+</section>
+<section id="credits-software-used" class="slide level2">
+<h2>Credits &amp; Software Used</h2>
+<ul>
+<li><strong>Code &amp; Version Control:</strong> Visual Studio Code,
+Pandoc + Reveal.js (for these slides), Git &amp; GitHub Pages</li>
+<li><strong>Design &amp; Planning:</strong> Figma (Brand Book &amp;
+wireframes and final collage), Notion (editorial calendar)</li>
+<li><strong>Libraries &amp; Fonts:</strong> Bootstrap 5.3.8, Bootstrap
+Icons 1.11.3, Lucide Icons (wine icon), Google Fonts (<em>Agdasima</em>
+&amp; <em>DM Sans</em>)</li>
+<li><strong>Third Party Services &amp; Assets:</strong> FormSubmit,
+Google Maps embed, verified Google reviews, and workshop photos/logos
+redesigned by Beatrice Bianco</li>
+</ul>
+</section>
+<section id="ai-use-declaration" class="slide level2">
+<h2>AI Use Declaration</h2>
+<ul>
+<li><strong>Tools used:</strong> Gemini and Claude</li>
+<li><strong>What I did myself:</strong> Project concept, visual
+identity, brand book, vector logo redesign, color palette, typography,
+Google Maps setup, Instagram relaunch and Notion editorial plan, Figma
+wireframes, graphic assets, and the final assembly and customization of
+every section of the site</li>
+<li><strong>How AI helped me:</strong>
+<ul>
+<li>Starting from layout structures and CSS rules adapted from a
+previous web development exam and W3Schools, I used AI to understand how
+to write new implementations and JavaScript features (modal gallery,
+scroll counters, session cookie banner)</li>
+<li>Debugging syntax errors and fixing W3C validation warnings</li>
+<li>Translating the Italian pages into English, then proofreading and
+refining the English texts</li>
+</ul></li>
+<li>Chat logs are saved and available upon request</li>
+</ul>
+<p><strong>Thank you for your attention!</strong><br />
+Live site:
+<code>https://bea-bianco.github.io/il-Falegname-Cortese/</code></p>
+</section>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/reveal.js@^6/dist/reveal.js"></script>
+
+  <!-- reveal.js plugins -->
+  <script src="https://unpkg.com/reveal.js@^6/dist/plugin/notes.js"></script>
+  <script src="https://unpkg.com/reveal.js@^6/dist/plugin/search.js"></script>
+  <script src="https://unpkg.com/reveal.js@^6/dist/plugin/zoom.js"></script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+        // Display controls in the bottom right corner
+        controls: true,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: true,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'bottom-right',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: true,
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: false,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'default',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: true,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'slide',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'fade',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1280,
+
+        height: 720,
+
+        // reveal.js plugins
+        plugins: [
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    </body>
+</html>

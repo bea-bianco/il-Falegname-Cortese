@@ -5,7 +5,7 @@
 Bilingual (Italian / English) responsive website and technical presentation created for **Il Falegname Cortese**, a custom woodworking and carpentry workshop based in Santo Stefano Belbo (Langhe, Piedmont, Italy).
 
 - **Live Website:** [https://bea-bianco.github.io/il-Falegname-Cortese/](https://bea-bianco.github.io/il-Falegname-Cortese/)
-- **Presentation Slides (Reveal.js):** [https://bea-bianco.github.io/il-Falegname-Cortese/presentazione/](https://bea-bianco.github.io/il-Falegname-Cortese/presentazione/)
+- **Presentation Slides (Reveal.js):** [https://bea-bianco.github.io/il-Falegname-Cortese/presentazione/](https://bea-bianco.github.io/il-Falegname-Cortese/Presentazione/)
 - **Author:** Beatrice Bianco
 
 ---

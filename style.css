@@ -242,13 +242,13 @@ h1, h2, h3, h4, h5, h6 {
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.card-cliente:hover,
-.card-recensioni:hover,
-.card-perche:hover,
-.card-contatto:hover,
-.card-instagram:hover {
+body .card-cliente:hover,
+body .card-recensioni:hover,
+body .card-perche:hover,
+body .card-contatto:hover,
+body .card-instagram:hover {
   transform: translateY(-5px);
-  box-shadow: 0 12px 24px rgba(106, 63, 25, 0.12) !important;
+  box-shadow: 0 12px 24px rgba(106, 63, 25, 0.12);
 }
 
 
